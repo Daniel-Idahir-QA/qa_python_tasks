@@ -1,8 +1,7 @@
 from selenium import webdriver
 import time
-
 # Initialize the driver
-driver = webdriver.Chrome()
+driver = webdriver.Edge()
 
 # Add a wait
 time.sleep(5)

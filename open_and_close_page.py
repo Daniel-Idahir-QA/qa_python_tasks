@@ -1,13 +1,12 @@
+import time
 from selenium import webdriver
 
-driver = webdriver.Chrome()
+driver = webdriver.Edge()
 driver.maximize_window()
 
-# Open the test stand page
-driver...
+time.sleep(5)
+driver.get("https://around-v1.nm.tripleten-services.com/signin?lng=es")
+current_url = driver.current_url
+assert "/signin" in current_url
 
-# Check that /signin was added to the URL
-assert ...
-
-# Close the browser
-driver...
+driver.quit()
